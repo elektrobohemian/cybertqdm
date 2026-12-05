@@ -1,6 +1,6 @@
 [project]
 name = "cybertqdm"
-version = "0.2.10"
+version = "0.2.12"
 description = "A wrapper around tqdm that displays progress on an e-ink display connected over USB"
 keywords = ["tqdm", "progress bar", "e-ink", "e-paper", "raspberry pi pico", "micropython"]
 classifiers = [
@@ -13,7 +13,7 @@ license-files = ["LICENSE"]
 authors = [
     { name = "David Zellhöfer", email = "david.zellhoefer@hwr-berlin.de" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "mpremote>=1.29.0",
     "pyserial>=3.5",
